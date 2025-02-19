@@ -1,2 +1,2 @@
 Bienvenue !
-C'est ici que nous commenterons nos avancements dans le  backend
+C'est ici que nous commenterons nos avancements dans le  backend.
